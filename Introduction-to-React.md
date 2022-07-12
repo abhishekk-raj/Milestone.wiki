@@ -1,8 +1,8 @@
-# What is React
+## What is React
 
 React is a UI framework that helps developers to create frontend applications.
 
-# Why using React
+## Why using React
 
 There are several reasons to use React -
 
@@ -14,11 +14,11 @@ There are several reasons to use React -
 - React has great developer tools to debug your application if stuck at any issue.
 - If you learn react, it’s very easy to learn React Native to develop almost 99% native mobile applications
 
-# What is TypeScript
+## What is TypeScript
 
 TypeScript is a strongly typed programming language that builds on JavaScript, giving you better tooling at any scale.
 
-# Why to use typescript?
+## Why to use typescript?
 
 There are a lot of reasons to use Typescript -
 
@@ -29,11 +29,11 @@ There are a lot of reasons to use Typescript -
 - You can use absolute import and import aliases (relative path)
 - It has a great community support and most of the libraries support typescript
 
-# What is Sass?
+## What is Sass?
 
 Sass stands for Syntactically Awesome Stylesheet, it's a CSS pre-processor.
 
-# Why to use Sass?
+## Why to use Sass?
 
 - You can create variables and use it multiple times so whenever you will have to update anything like background color then you just have to update at one place and it will change everywhere
 - You can create mixins for media queries
@@ -41,20 +41,20 @@ Sass stands for Syntactically Awesome Stylesheet, it's a CSS pre-processor.
 - SCSS allows to use maths operators inside stylesheet
 - You can extend css class into another css class
 
-# Install NodeJS
+## Install NodeJS
 
 To install NodeJS, visit its [Official website](https://nodejs.org/en/) and download it from there as per your operating system.
 
-# Create React Project
+## Create React Project
 
 We are using the [create-react-app library](https://create-react-app.dev/) to create our react application since it hides all the complexity to set up a local environment.
 
-## To create a new project -
+### To create a new project -
 
 - Open terminal/command prompt/powershell
 - Run this command - `npx create-react-app milestone --template typescript`
 
-## Command explanation
+### Command explanation
 
 - npx is used to use any library without installing it to machine
 - `create-react-app` is command to create new project
